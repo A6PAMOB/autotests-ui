@@ -10,6 +10,8 @@ from playwright.sync_api import Page, expect
         ("  ", "password"),
     ],
 )
+@pytest.mark.authorization
+@pytest.mark.regression
 def test_wrong_email_or_password_authorization(chromium_page: Page, email: str, password: str):
     chromium_page.goto("https://nikita-filonov.github.io/qa-automation-engineer-ui-course/#/auth/login")
 
